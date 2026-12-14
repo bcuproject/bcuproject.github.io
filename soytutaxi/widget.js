@@ -1,6 +1,6 @@
 /*! "Call Sofía" button — visitors book their transfer by talking to the AI assistant from the browser.
  * Add to any website with one line, before </body>:
- *   <script src="https://bcuproject.github.io/soytutaxi/widget.js" async></script>
+ *   <script src="https://app.im-tech.uk/soytutaxi/widget.js" async></script>
  * Options (attributes on the same script tag, all optional):
  *   data-color="#f5b800"        button colour
  *   data-label="Llamar a Sofía" text on the floating button
