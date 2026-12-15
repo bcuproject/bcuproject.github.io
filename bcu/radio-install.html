@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Install BCU Radio on your iPhone</title>
+    <meta name="description" content="Add the Black Cab Unite driver radio to your iPhone home screen in three taps." />
+
+    <!-- Static head tags: iOS reads these at "Add to Home Screen" time -->
+    <link rel="manifest" href="/radio.webmanifest" />
+    <meta name="theme-color" content="#0b0f17" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="BCU Radio" />
+    <link rel="apple-touch-icon" href="/radio-apple-touch-180.png" />
+    <link rel="icon" href="/radio-favicon.png" type="image/png" />
+
+    <style>
+      :root { color-scheme: dark; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        background: radial-gradient(120% 80% at 50% 0%, #16203040 0%, #0b0f17 60%), #0b0f17;
+        color: #e8eaf0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        display: flex;
+        justify-content: center;
+        padding: 28px 18px calc(40px + env(safe-area-inset-bottom));
+      }
+      .wrap { width: 100%; max-width: 460px; }
+      .logo {
+        width: 84px; height: 84px; border-radius: 20px; display: block; margin: 0 auto 16px;
+        box-shadow: 0 10px 30px #0008; background: #111826;
+      }
+      h1 { font-size: 22px; text-align: center; margin: 0 0 6px; letter-spacing: .2px; }
+      .sub { text-align: center; color: #98a2b3; font-size: 14px; margin: 0 0 24px; }
+      ol { list-style: none; counter-reset: s; padding: 0; margin: 0 0 22px; }
+      li {
+        counter-increment: s;
+        position: relative;
+        padding: 14px 14px 14px 56px;
+        margin-bottom: 10px;
+        border: 1px solid #1f2937;
+        background: #0f1522;
+        border-radius: 14px;
+        font-size: 15px;
+        line-height: 1.45;
+      }
+      li::before {
+        content: counter(s);
+        position: absolute; left: 14px; top: 13px;
+        width: 28px; height: 28px; border-radius: 999px;
+        display: grid; place-items: center;
+        background: linear-gradient(180deg, #e5b769, #c1913f);
+        color: #10151f; font-weight: 800; font-size: 14px;
+      }
+      b { color: #fff; }
+      .share {
+        display: inline-flex; align-items: center; gap: 6px;
+        padding: 1px 7px; border-radius: 7px; background: #1c2433; border: 1px solid #2b3648;
+      }
+      .share svg { width: 13px; height: 15px; }
+      .btn {
+        display: block; width: 100%; text-align: center; text-decoration: none;
+        padding: 15px; border-radius: 14px; font-weight: 700; font-size: 16px;
+        background: linear-gradient(180deg, #e5b769, #c1913f); color: #10151f;
+        box-shadow: 0 8px 22px #c1913f33;
+      }
+      .btn.secondary { background: #131b2a; color: #cbd5e1; border: 1px solid #263143; box-shadow: none; margin-top: 10px; font-weight: 600; }
+      .note { margin-top: 18px; font-size: 12.5px; color: #7b8698; text-align: center; line-height: 1.5; }
+      .return-box {
+        display: none; margin-bottom: 18px; padding: 14px; border-radius: 14px;
+        background: #111826; border: 1px solid #1f2937; text-align: center;
+      }
+      .return-box.on { display: block; }
+      .return-box p { margin: 0 0 10px; font-size: 14px; color: #cbd5e1; }
+      .return-box a { margin-top: 0; }
+      .banner {
+        display: none; margin-bottom: 18px; padding: 14px; border-radius: 14px;
+        background: #10231a; border: 1px solid #1f5138; color: #86efac; font-size: 14px; text-align: center;
+      }
+      .banner.on { display: block; }
+      @media (min-width: 600px) { body { padding-top: 56px; } }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <img class="logo" src="/radio-icon-192.png" alt="BCU Radio app icon" />
+      <h1>Install BCU Radio</h1>
+      <p class="sub">Add the driver radio to your home screen — works like a normal app, full screen, one tap to open.</p>
+
+      <div id="installed" class="banner">Already installed — open it from your home screen.</div>
+
+      <div id="returning" class="return-box">
+        <p>Already signed up? Tap below to open BCU Radio in your browser.</p>
+        <a class="btn secondary" href="/radio?pwa=0">Open BCU Radio</a>
+      </div>
+
+      <div id="ios-steps">
+        <ol>
+          <li>Open this page in <b>Safari</b> (not Chrome — iPhone only installs from Safari).</li>
+          <li>
+            Tap the
+            <span class="share">
+              <svg viewBox="0 0 20 24" fill="none" stroke="#e8eaf0" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M10 1v14" /><path d="M5 6l5-5 5 5" /><path d="M4 10H2v13h16V10h-2" />
+              </svg>
+              Share
+            </span>
+            button at the bottom of Safari.
+          </li>
+          <li>Scroll down and tap <b>Add to Home Screen</b>, then tap <b>Add</b>.</li>
+          <li>Close Safari and open <b>BCU Radio</b> from your home screen. Sign in with your 4-digit PIN.</li>
+        </ol>
+      </div>
+
+      <div id="android-steps" style="display:none">
+        <ol>
+          <li>Tap the <b>⋮</b> menu in Chrome.</li>
+          <li>Tap <b>Install app</b> (or <b>Add to Home screen</b>).</li>
+          <li>Open <b>BCU Radio</b> from your home screen and sign in with your PIN.</li>
+        </ol>
+        <a class="btn" id="android-install" href="#" style="display:none">Install now</a>
+      </div>
+
+      <a class="btn secondary" href="/driver-login">Skip — open in browser</a>
+
+      <p class="note">
+        Allow <b>microphone</b> and <b>location</b> when asked — the radio and job dispatch need both.<br />
+        New driver? Send <b>WT</b> to the BCU WhatsApp line to register.
+      </p>
+    </main>
+
+    <script>
+      (function () {
+        var ua = navigator.userAgent || "";
+        var isIOS = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+        var standalone = window.matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+
+        if (!isIOS) {
+          document.getElementById("ios-steps").style.display = "none";
+          document.getElementById("android-steps").style.display = "block";
+        }
+        if (standalone) {
+          document.getElementById("installed").classList.add("on");
+          setTimeout(function () { location.replace("/radio?pwa=1"); }, 1200);
+        } else {
+          document.getElementById("returning").classList.add("on");
+        }
+
+        var deferred = null;
+        var btn = document.getElementById("android-install");
+        window.addEventListener("beforeinstallprompt", function (e) {
+          e.preventDefault();
+          deferred = e;
+          btn.style.display = "block";
+        });
+        btn.addEventListener("click", function (e) {
+          e.preventDefault();
+          if (!deferred) return;
+          deferred.prompt();
+          deferred = null;
+          btn.style.display = "none";
+        });
+      })();
+    </script>
+  </body>
+</html>

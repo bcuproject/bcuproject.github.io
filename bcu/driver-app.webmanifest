@@ -1,0 +1,19 @@
+{
+  "name": "Black Cab Unite Driver",
+  "short_name": "BCU Driver",
+  "description": "Black Cab Unite driver app — jobs, dispatch, radio and SumUp.",
+  "start_url": "/driver-app",
+  "scope": "/",
+  "id": "/driver-app",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "portrait",
+  "background_color": "#0b0f17",
+  "theme_color": "#0b0f17",
+  "categories": ["business", "navigation", "productivity"],
+  "icons": [
+    { "src": "/driver-app-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/driver-app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/driver-app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
