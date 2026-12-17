@@ -7,7 +7,7 @@
  *   data-position="right"       "right" or "left"
  *   data-lang="es"              "es" or "en" (default: the page's language)
  *   data-button="false"         no floating button (open it from your own buttons only)
- *   data-whatsapp="5491163692528"  WhatsApp shown when the call can't connect
+ *   data-whatsapp="5491124902294"  WhatsApp shown when the call can't connect
  * Open it from your own button or link: href="#llamar", or data-sofia-call on any element, or window.SofiaCall.open()
  */
 (function () {
@@ -19,7 +19,7 @@
   var LK_SRC = "https://cdn.jsdelivr.net/npm/livekit-client@2.26.0/dist/livekit-client.umd.js";
   var ACCENT = attr("color", "#f5b800");
   var SIDE = attr("position", "right") === "left" ? "left" : "right";
-  var WA = attr("whatsapp", "5491163692528").replace(/\D/g, "");
+  var WA = attr("whatsapp", "5491124902294").replace(/\D/g, "");
   var LANG = /^en/i.test(attr("lang", document.documentElement.lang || navigator.language || "es")) ? "en" : "es";
   var T = {
     es: { label: "Llamar a Sofía", title: "Sofía", sub: "Asistente de traslados · Ezeiza y Aeroparque",
